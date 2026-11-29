@@ -180,5 +180,13 @@ body{font-size:16px;line-height:1.7}
   .card-title{font-size:1.4rem}
   .news-list li{font-size:.8rem;grid-template-columns:80px minmax(0,1fr);padding:2px 0}
   .publication-title{font-size:1rem;line-height:1.35}
-  .callout{font-size:1rem;line-height:1.5}
+  .callout{font-size:.875rem;line-height:1.55}
 }
+
+.internship-item{padding:16px 18px;border:1px solid #eee;border-radius:6px;background:#fcfcfc}
+.internship-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.internship-heading h3{margin:0;font-size:1rem;line-height:1.5}
+.internship-heading span{flex:none;color:#888;font-size:.8rem}
+.internship-role{margin-top:4px;color:var(--gold);font-size:.9rem;font-weight:600}
+.internship-item p{margin:8px 0 0;font-size:.9rem;line-height:1.6}
+@media(max-width:560px){.internship-heading{flex-direction:column;gap:2px}.internship-item{padding:12px}}
