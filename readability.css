@@ -183,10 +183,32 @@ body{font-size:16px;line-height:1.7}
   .callout{font-size:.875rem;line-height:1.55}
 }
 
-.internship-item{padding:16px 18px;border:1px solid #eee;border-radius:6px;background:#fcfcfc}
-.internship-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
-.internship-heading h3{margin:0;font-size:1rem;line-height:1.5}
-.internship-heading span{flex:none;color:#888;font-size:.8rem}
-.internship-role{margin-top:4px;color:var(--gold);font-size:.9rem;font-weight:600}
-.internship-item p{margin:8px 0 0;font-size:.9rem;line-height:1.6}
-@media(max-width:560px){.internship-heading{flex-direction:column;gap:2px}.internship-item{padding:12px}}
+/* Match the reference site's dated timeline cards for education and internship. */
+.experience-timeline{padding-left:98px;margin-top:15px}
+.experience-timeline:before{left:94px}
+.experience-timeline .timeline-label{left:-100px;top:8px;width:86px;text-align:right;line-height:1.25}
+.experience-kind,.experience-date{display:block}
+.experience-kind{color:var(--gold);font-size:10px;font-weight:700;letter-spacing:.04em}
+.experience-date{margin-top:5px;color:#999;font-size:10px}
+.experience-header{display:flex;justify-content:space-between;align-items:flex-start;gap:18px}
+.experience-header>div:first-child{min-width:0}
+.experience-org{margin:0;color:var(--ink);font-size:15px;font-weight:750;line-height:1.45}
+.experience-role{margin-top:2px;color:#555;font-size:12px;line-height:1.5}
+.experience-meta{display:flex;flex:none;flex-direction:column;align-items:flex-end;color:#888;font-size:11px;line-height:1.45;text-align:right}
+.experience-meta span+span{color:#aaa;font-size:10px}
+.experience-timeline .exp-details{margin-top:10px;font-size:11px}
+.experience-timeline .timeline-item:last-child{margin-bottom:0}
+@media(max-width:560px){
+  .experience-timeline{padding-left:55px}
+  .experience-timeline:before{left:51px}
+  .experience-timeline .timeline-label{left:-57px;width:43px;top:8px}
+  .experience-kind{font-size:7px;letter-spacing:0}
+  .experience-date{font-size:8px}
+  .experience-header{gap:8px}
+  .experience-org{font-size:12px}
+  .experience-role{font-size:10px}
+  .experience-meta{font-size:9px}
+  .experience-meta span:first-child{display:none}
+  .experience-meta span+span{font-size:9px}
+  .experience-timeline .exp-details{font-size:9px}
+}
