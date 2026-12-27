@@ -190,8 +190,13 @@ body{font-size:16px;line-height:1.7}
 .experience-kind,.experience-date{display:block}
 .experience-kind{color:var(--gold);font-size:10px;font-weight:700;letter-spacing:.04em}
 .experience-date{margin-top:5px;color:#999;font-size:10px}
-.experience-header{display:flex;justify-content:space-between;align-items:flex-start;gap:18px}
+.experience-header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
 .experience-header>div:first-child{min-width:0}
+.experience-brand{display:flex;align-items:center;gap:10px;min-width:0}
+.experience-heading{min-width:0}
+.experience-logo-box{width:64px;height:42px;flex:none;display:flex;align-items:center;justify-content:center;padding:4px 5px;background:#fff;border:1px solid #ece6d4;border-radius:6px;overflow:hidden}
+.experience-logo{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.experience-org-zh{white-space:nowrap}
 .experience-org{margin:0;color:var(--ink);font-size:15px;font-weight:750;line-height:1.45}
 .experience-role{margin-top:2px;color:#555;font-size:12px;line-height:1.5}
 .experience-meta{display:flex;flex:none;flex-direction:column;align-items:flex-end;color:#888;font-size:11px;line-height:1.45;text-align:right}
@@ -205,6 +210,8 @@ body{font-size:16px;line-height:1.7}
   .experience-kind{font-size:7px;letter-spacing:0}
   .experience-date{font-size:8px}
   .experience-header{gap:8px}
+  .experience-brand{gap:8px}
+  .experience-logo-box{width:50px;height:32px;padding:2px 4px;border-radius:5px}
   .experience-org{font-size:12px}
   .experience-role{font-size:10px}
   .experience-meta{font-size:9px}
