@@ -49,7 +49,7 @@
             <a href="mailto:chen_fengshuo@163.com" aria-label="Email">Email</a>
             <a href="https://github.com/FengshuoChen" target="_blank" rel="noreferrer">GitHub</a>
           </div>
-          <div class="small-text">Last Updated Date: 2026/11/04</div>
+          <div class="small-text">Last Updated Date: 2026/12/27</div>
         </div>
       </div>
     </aside>
@@ -175,11 +175,31 @@
           <div class="card-title">Internship</div>
           <div class="timeline-container experience-timeline">
             <article class="timeline-item">
-              <div class="timeline-label"><span class="experience-kind">COMPANY</span><span class="experience-date">2026.10<br>–<br>2026.11</span></div>
+              <div class="timeline-label"><span class="experience-kind">COMPANY</span><span class="experience-date">2026.10<br>–<br>2026.12</span></div>
               <div class="timeline-content">
                 <div class="exp-container">
-                  <div class="experience-header"><div><h3 class="experience-org">Hesai Technology · 禾赛科技</h3><div class="experience-role">Multimodal Algorithm Engineer</div></div><div class="experience-meta"><span>2026.10 — 2026.11</span><span>Shanghai, China</span></div></div>
-                  <ul class="exp-details"><li><strong>Highlight:</strong> Applied vision-language models (VLMs) to 3D panoptic segmentation.</li></ul>
+                  <div class="experience-header"><div><h3 class="experience-org">Hesai Technology · 禾赛科技</h3><div class="experience-role">Multimodal Understanding Algorithm Engineer</div></div><div class="experience-meta"><span>2026.10 — 2026.12</span><span>Shanghai, China</span></div></div>
+                  <ul class="exp-details">
+                    <li><strong>Overview:</strong> Built a VLM-driven 2D–3D collaborative semantic segmentation framework for 3DGS to address 2D segmentation error accumulation, cross-view semantic conflicts, and fine-grained object segmentation.</li>
+                    <li><strong>Multimodal Reasoning &amp; Self-Correction:</strong> Designed a VLM agent with visual perception, autonomous decision-making, SAM tool invocation, and result verification to jointly understand raw images and masks for iterative error correction.</li>
+                    <li><strong>2D–3D Collaborative Understanding:</strong> Constructed cross-view instance association and bidirectional feedback via camera poses and 3D Gaussians, aggregating multi-view visual cues to alleviate occlusion-induced category conflicts.</li>
+                    <li><strong>Geometry-Aware Multi-View Fusion:</strong> Designed an inverse-square-distance weighted fusion strategy combined with 3D graph optimization, high-confidence semantic locking, and multi-metric constraints to enhance 3D semantic consistency and boundary precision.</li>
+                    <li><strong>Results:</strong> Validated 80-class 3D semantic segmentation in real indoor and outdoor scenes, improving Precision by <strong>54.1%</strong> and F1-score by <strong>40.0%</strong>.</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-label"><span class="experience-kind">COMPANY</span><span class="experience-date">2024.06<br>–<br>2024.09</span></div>
+              <div class="timeline-content">
+                <div class="exp-container">
+                  <div class="experience-header"><div><h3 class="experience-org">Dahua Technology · 大华股份</h3><div class="experience-role">R&amp;D Engineer</div></div><div class="experience-meta"><span>2024.06 — 2024.09</span><span>Hangzhou, China</span></div></div>
+                  <ul class="exp-details">
+                    <li><strong>Overview:</strong> Designed a lightweight multimodal salient object detection network to address high parameter counts and computational overhead on resource-constrained embedded platforms.</li>
+                    <li><strong>Lightweight Feature Extraction:</strong> Introduced Mamba visual encoders using selective state space models to capture long-range dependencies with lower parameter and compute costs while improving target representation in complex scenes.</li>
+                    <li><strong>Cross-Modal Feature Fusion:</strong> Stacked and serialized multimodal image features into a Mamba fusion module for joint modeling, exploiting cross-modal complementarity to sharpen foreground–background separation.</li>
+                    <li><strong>Results:</strong> Achieved a compact <strong>1 MB</strong> model size with <strong>98.1% fewer parameters</strong> while matching MFDF-Net detection performance on the VDT-2048 dataset.</li>
+                  </ul>
                 </div>
               </div>
             </article>
