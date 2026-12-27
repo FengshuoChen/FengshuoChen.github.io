@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sigmar+One&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="readability.css?v=experience-timeline-5">
+  <link rel="stylesheet" href="styles.css?v=clean-1">
+  <link rel="stylesheet" href="readability.css?v=clean-1">
 </head>
 <body>
   <header class="header-wrapper">
@@ -31,14 +31,13 @@
   <main class="main-layout">
     <aside class="left-hero">
       <div class="hero-card">
-        <div class="avatar-crop"><img class="profile-pic" src="assets/avatar.png" alt="黄色小猫玩偶头像"></div>
+        <div class="avatar-crop"><img class="profile-pic" src="assets/avatar.webp" alt="黄色小猫玩偶头像"></div>
         <div class="hero-meta">
           <div class="meta-name-row"><div class="meta-name">陈烽硕</div><div class="meta-subname">Fengshuo Chen</div></div>
           <div class="meta-affiliation">Incoming M.Eng. @ Fudan</div>
           <div class="meta-description">
-            <div>🤖 Multimodal Vision Researcher</div>
-            <div>🎯 Salient Object Detection</div>
-            <div>🧩 Few-Shot Segmentation</div>
+            <div>🤖 Vision-Language Models (VLM)</div>
+            <div>🧠 Multimodal Understanding</div>
           </div>
           <div class="meta-link">
             <a class="meta-linkitem" href="#publications">Publications</a>
@@ -68,24 +67,16 @@
           <div class="card-title">News</div>
           <ul class="news-list">
             <li><div class="news-time">2026</div><div class="news-content">My first-authored paper <a href="#paper-tigrnet" class="news-ref">TIGRNet</a> was published in <em>IEEE Signal Processing Letters</em>.</div></li>
-            <li><div class="news-time">2026</div><div class="news-content"><a href="#paper-qmsam" class="news-ref">QM-SAM</a>, submitted to <em>IEEE Transactions on Image Processing</em>, is under major revision.</div></li>
+            <li><div class="news-time">2026</div><div class="news-content"><a href="#paper-qmsam" class="news-ref">QM-SAM</a>, submitted to <em>IEEE Transactions on Multimedia</em>, is under revision.</div></li>
             <li><div class="news-time">2024</div><div class="news-content">Our Mamba-based lightweight multimodal saliency project received First Prize at the Dahua Cup Technical Innovation Competition.</div></li>
           </ul>
         </section>
 
         <section class="section-block" id="publications">
-          <div class="publications-select">
-            <div class="card-title">Publications</div>
-            <select class="tag-select-filter" id="paper-filter" aria-label="Filter publications">
-              <option value="all">All</option>
-              <option value="published">Published</option>
-              <option value="revision">Under Revision</option>
-            </select>
-          </div>
-          <div class="publications-info"><div class="publications-info-small">Publication status and reported results are summarized from my CV.</div></div>
+          <div class="card-title">Publications</div>
           <div class="publications-list">
-              <article class="publication-card" id="paper-tigrnet" data-status="published">
-              <img class="publication-image publication-figure" src="assets/tigrnet-architecture.png" alt="TIGRNet text-guided retrieval network architecture">
+            <article class="publication-card" id="paper-tigrnet">
+              <img class="publication-image publication-figure" src="assets/tigrnet-architecture.webp" alt="TIGRNet text-guided retrieval network architecture">
               <div class="publication-content">
                 <div class="publication-venue"><span class="venue-tag journal">IEEE SPL</span><span class="venue-tag published">Published</span></div>
                 <h3 class="publication-title">Text-Image Guided Retrieval Network for Triple-Modal Images Few-Shot Semantic Segmentation</h3>
@@ -95,10 +86,10 @@
                 <div class="publication-tags"><span class="tag-item-show">Text-Guided</span><span class="tag-item-show">Multimodal Segmentation</span><span class="tag-item-show">2025.07 — 2026.05</span></div>
               </div>
             </article>
-            <article class="publication-card" id="paper-qmsam" data-status="revision">
-              <img class="publication-image publication-figure" src="assets/qmsam-architecture.png" alt="QM-SAM quality-guided and modality-adapted architecture">
+            <article class="publication-card" id="paper-qmsam">
+              <img class="publication-image publication-figure" src="assets/qmsam-architecture.webp" alt="QM-SAM quality-guided and modality-adapted architecture">
               <div class="publication-content">
-                <div class="publication-venue"><span class="venue-tag journal">IEEE TIP</span><span class="venue-tag revision">Major Revision</span></div>
+                <div class="publication-venue"><span class="venue-tag journal">IEEE TMM</span><span class="venue-tag revision">Under Revision</span></div>
                 <h3 class="publication-title">QM-SAM: Quality-Guided and Modality-Adapted Segment Anything Model for Arbitrary Modality Salient Object Detection</h3>
                 <div class="publication-title-zh">质量引导与模态自适应的 Segment Anything 任意模态显著性目标检测</div>
                 <div class="publication-authors"><strong>Fengshuo Chen</strong> · Second author</div>

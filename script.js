@@ -1,7 +1,6 @@
 const menuButton = document.querySelector('.hamburger');
 const nav = document.querySelector('.header-nav');
 const header = document.querySelector('.header-wrapper');
-const filter = document.querySelector('#paper-filter');
 const leftHero = document.querySelector('.left-hero');
 
 const setSidebarStickyOffset = () => {
@@ -28,9 +27,3 @@ nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () =>
   nav.classList.remove('show');
   menuButton.setAttribute('aria-expanded', 'false');
 }));
-
-filter.addEventListener('change', () => {
-  document.querySelectorAll('.publication-card').forEach((paper) => {
-    paper.hidden = filter.value !== 'all' && paper.dataset.status !== filter.value;
-  });
-});

@@ -14,9 +14,6 @@ body{font-size:16px;line-height:1.7}
 .news-list{padding:8px 13px;max-height:12em}
 .news-list li{grid-template-columns:68px minmax(0,1fr);font-size:13px;line-height:1.75;padding:6px 0}
 .news-time{font-size:12px}
-.publications-select{gap:15px}
-.tag-select-filter{font-size:12px;height:26px}
-.publications-info-small{font-size:11px}
 .publication-card{gap:22px;padding:16px 0}
 .publication-image{width:220px;height:150px;flex-basis:220px}
 .publication-content{min-height:150px}
@@ -29,20 +26,7 @@ body{font-size:16px;line-height:1.7}
 .timeline-item{margin-bottom:13px}
 .timeline-content{padding:13px 16px}
 .timeline-label{font-size:8px}
-.exp-type{font-size:10px;padding:2px 9px}
-.exp-period{font-size:11px}
-.exp-title{font-size:13px;margin:7px 0 2px}
-.exp-subtitle{font-size:11px}
 .exp-details{font-size:11px;line-height:1.75;margin-top:7px}
-.education-item{padding:13px 15px}
-.education-university{font-size:13px}
-.education-period{font-size:11px}
-.education-period span{font-size:10px}
-.education-details,.education-details p{font-size:11px}
-.education-courses{font-size:10px}
-.award-item{font-size:12px;grid-template-columns:18px 45px minmax(0,1fr);margin:7px 0}
-.award-year{font-size:11px}
-.more{font-size:13px}
 .page-footer{font-size:11px;padding-top:15px}
 .page-footer a{font-size:11px}
 .meta-name{font-size:27px}
@@ -130,13 +114,7 @@ body{font-size:16px;line-height:1.7}
   .timeline-container:before{left:28px}
   .timeline-label{left:-32px;width:27px;font-size:6px}
   .timeline-content{padding:10px}
-  .exp-title{font-size:11px}
   .exp-details{font-size:9px}
-  .education-item{padding:10px}
-  .education-university{font-size:11px}
-  .education-period{font-size:9px}
-  .education-details,.education-details p{font-size:10px}
-  .award-item{grid-template-columns:14px 34px minmax(0,1fr);font-size:10px}
   .page-footer{font-size:9px}
 }
 
