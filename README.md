@@ -1,4 +1,4 @@
-# 陈烽硕 · 个人学术主页
+# Fengshuo Chen · Academic Homepage
 
 纯静态 HTML/CSS/JavaScript 网站，无需安装依赖。页面结构参考 Long Ling 的个人学术主页和其公开源码仓库：<https://github.com/LucyLing24/longling>。
 
